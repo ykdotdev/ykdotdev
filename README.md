@@ -1,8 +1,28 @@
 # Hi, I'm YK
 
-I design and build fast websites, from the first sketch to launch.
+I make websites fast and Windows 11 lose weight.
 
-Most of my code lives in private repos, so here's the work itself.
+## QuantOS: Windows 11, minus the bloat
+
+<a href="https://github.com/ykdotdev/QuantOS">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/quantos-dark.png">
+    <img src="images/quantos-light.png" alt="QuantOS Builder, on the page where you choose which Windows apps to remove">
+  </picture>
+</a>
+
+Give it the official Windows 11 ISO and tick what you don't want. It builds you a lighter one.
+
+- **Less running:** about 40% less RAM at idle and around half the processes ([how we measured](https://github.com/ykdotdev/QuantOS#results))
+- **Less junk:** no ads, Copilot, Recall or preinstalled apps you never asked for
+- **Faster copying:** an optional file manager, written in Rust, copies folders full of small files up to 18× faster on an SSD
+- **Easy to undo:** most changes switch back from one settings window
+
+Open source and in early beta. **[See QuantOS →](https://github.com/ykdotdev/QuantOS)**
+
+## Websites
+
+I design and build fast websites, from the first sketch to launch. Most of that code is private, so here's the work itself.
 
 <table>
   <tr>
@@ -30,12 +50,6 @@ Most of my code lives in private repos, so here's the work itself.
     </td>
   </tr>
 </table>
-
-<!-- Show this once the QuantOS repo is public:
-### Also building
-
-**QuantOS**: Windows 11, minus the bloat. Builds a lighter ISO from your own official copy. Open source, in Rust and PowerShell.
--->
 
 ### Want a site like these?
 

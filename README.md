@@ -1,4 +1,4 @@
-# Hi, I'm YK
+# Hi, I'm Yatharth
 
 I make websites fast and Windows 11 lose weight.
 
